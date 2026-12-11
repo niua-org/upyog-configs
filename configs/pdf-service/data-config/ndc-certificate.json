@@ -1,0 +1,128 @@
+{
+  "key": "ndc-certificate",
+  "documentType": "NDC_CERTIFICATE",
+  "DataConfigs": {
+    "moduleName": "ndc-services",
+    "version": "1.0.0",
+    "baseKeyPath": "$.Applications.*",
+    "entityIdPath": "$.applicationNo",
+    "isCommonTableBorderRequired": false,
+    "mappings": [
+      {
+        "mappings": [
+          {
+            "direct": [
+              {
+                "variable": "applicationNo",
+                "value": {
+                  "path": "$.applicationNo"
+                }
+              },
+              {
+                "variable": "tenantId",
+                "value": {
+                  "path": "$.tenantId"
+                }
+              }
+            ]
+          },
+          {
+            "externalAPI": [
+              {
+                "path": "http://ndc-services:8080/ndc-services/ndc/_search",
+                "queryParam": "tenantId=$.tenantId,applicationNo=$.applicationNo",
+                "apiRequest": null,
+                "requesttype": "POST",
+                "responseMapping": [
+                  {
+                    "variable": "applicationNo",
+                    "value": "$.Applications[0].applicationNo"
+                  },
+                  {
+                    "variable": "issuanceDate",
+                    "value": "$.Applications[0].auditDetails.lastModifiedTime",
+                    "type": "date",
+                    "format": "DD/MM/YYYY"
+                  },
+                  {
+                    "variable": "applicationStatus",
+                    "value": "$.Applications[0].applicationStatus"
+                  },
+                  {
+                    "variable": "reason",
+                    "value": "$.Applications[0].reason"
+                  },
+                  {
+                    "variable": "tenantId",
+                    "value": "$.Applications[0].tenantId"
+                  },
+                  {
+                    "variable": "propertyId",
+                    "value": "$.Applications[0].NdcDetails[?(@.businessService=='PT')].consumerCode"
+                  },
+                  {
+                    "variable": "propertyType",
+                    "value": "$.Applications[0].NdcDetails[?(@.businessService=='PT')].additionalDetails.propertyType"
+                  },
+                  {
+                    "variable": "propertyAddress",
+                    "value": "$.Applications[0].NdcDetails[?(@.businessService=='PT')].additionalDetails.propertyAddress"
+                  },
+                  {
+                    "variable": "applicantName",
+                    "value": "$.Applications[0].owners[0].name"
+                  },
+                  {
+                    "variable": "fatherName",
+                    "value": "$.Applications[0].owners[0].fatherOrHusbandName"
+                  },
+                  {
+                    "variable": "mobileNumber",
+                    "value": "$.Applications[0].owners[0].mobileNumber"
+                  },
+                  {
+                    "variable": "approvedBy",
+                    "value": "$.Applications[0].processInstance.assigner.name"
+                  },
+                  {
+                    "variable": "designation",
+                    "value": "$.Applications[0].additionalDetails.designation"
+                  },
+                  {
+                    "variable": "qrCode",
+                    "value": "$.Applications[0].applicationNo"
+                  }
+                ]
+              },
+              {
+                "path": "http://egov-mdms-service:8080/egov-mdms-service/v1/_get",
+                "queryParam": "moduleName=tenant&masterName=tenants&tenantId=pg&filter=%5B%3F(%40.code%3D%3D%27{$.tenantId}%27)%5D",
+                "apiRequest": null,
+                "requesttype": "POST",
+                "responseMapping": [
+                  {
+                    "variable": "ulbName",
+                    "value": "$.MdmsRes.tenant.tenants[0].city.name"
+                  },
+                  {
+                    "variable": "logoImage",
+                    "value": "$.MdmsRes.tenant.tenants[0].logoId",
+                    "type": "image"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "qrcodeConfig": [
+              {
+                "variable": "qrcodeimage",
+                "value": "Application No: {{applicationNo}}, Property ID: {{propertyId}}, Tenant: {{tenantId}}"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

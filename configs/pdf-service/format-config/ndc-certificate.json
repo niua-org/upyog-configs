@@ -1,0 +1,289 @@
+{
+  "key": "ndc-certificate",
+  "config": {
+    "defaultStyle": {
+      "font": "Cambay"
+    },
+    "pageSize": "A4",
+    "pageMargins": [
+      36,
+      36,
+      36,
+      36
+    ],
+    "background": {
+      "canvas": [
+        {
+          "type": "rect",
+          "x": 12,
+          "y": 12,
+          "w": 571,
+          "h": 818,
+          "lineWidth": 1,
+          "lineColor": "#94a3b8"
+        }
+      ]
+    },
+    "content": [
+      {
+        "columns": [
+          {
+            "width": 85,
+            "image": "{{logoImage}}",
+            "fit": [
+              75,
+              75
+            ],
+            "alignment": "left"
+          },
+          {
+            "width": "*",
+            "stack": [
+              {
+                "text": "Urban Platform for DeliverY of Online Governance (UPYOG)",
+                "fontSize": 13,
+                "bold": true,
+                "alignment": "center"
+              },
+              {
+                "text": "Municipal Corporation {{ulbName}}",
+                "fontSize": 11,
+                "alignment": "center",
+                "margin": [
+                  0,
+                  4,
+                  0,
+                  0
+                ]
+              },
+              {
+                "text": "No Dues Certificate",
+                "fontSize": 11,
+                "alignment": "center",
+                "margin": [
+                  0,
+                  2,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "width": 85,
+            "image": "{{qrcodeimage}}",
+            "fit": [
+              75,
+              75
+            ],
+            "alignment": "right"
+          }
+        ],
+        "margin": [
+          0,
+          0,
+          0,
+          14
+        ]
+      },
+      {
+        "text": [
+          {
+            "text": "Date Of Issuance : ",
+            "bold": true
+          },
+          {
+            "text": "{{issuanceDate}}",
+            "bold": true
+          }
+        ],
+        "fontSize": 10,
+        "alignment": "right",
+        "margin": [
+          0,
+          0,
+          0,
+          6
+        ]
+      },
+      {
+        "text": [
+          {
+            "text": "NDC No: ",
+            "bold": false
+          },
+          {
+            "text": "{{applicationNo}}",
+            "bold": true
+          },
+          {
+            "text": "  ,  Property ID: ",
+            "bold": false
+          },
+          {
+            "text": "{{propertyId}}",
+            "bold": true
+          },
+          {
+            "text": "  ,  Property Type: ",
+            "bold": false
+          },
+          {
+            "text": "{{propertyType}}",
+            "bold": true
+          }
+        ],
+        "fontSize": 9.5,
+        "margin": [
+          0,
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "text": [
+          {
+            "text": "Property Address: ",
+            "bold": false
+          },
+          {
+            "text": "{{propertyAddress}}",
+            "bold": true
+          },
+          {
+            "text": "  Owned by: ",
+            "bold": false
+          },
+          {
+            "text": "{{applicantName}}",
+            "bold": true
+          }
+        ],
+        "fontSize": 9.5,
+        "margin": [
+          0,
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "text": [
+          {
+            "text": "Applicant Name: ",
+            "bold": false
+          },
+          {
+            "text": "{{applicantName}}",
+            "bold": true
+          },
+          {
+            "text": " (s/o, d/o) ",
+            "bold": false
+          },
+          {
+            "text": "{{fatherName}}",
+            "bold": true
+          },
+          {
+            "text": " resident of ",
+            "bold": false
+          },
+          {
+            "text": "{{propertyAddress}}",
+            "bold": true
+          },
+          {
+            "text": ".",
+            "bold": false
+          }
+        ],
+        "fontSize": 9.5,
+        "margin": [
+          0,
+          0,
+          0,
+          12
+        ]
+      },
+      {
+        "ul": [
+          "This is to certify that, as per the records and data with {{ulbName}}, all applicable municipal dues related to the above mentioned property have been duly recovered / deposited.",
+          "This No Dues Certificate is valid for one month from the date of issuance.",
+          "This is only a No Dues Certificate for municipal dues as on date and it does not regulate the compliance of building regulations, change of land use, any fire safety regulations or any other compliance under any act/rules.",
+          "This No Dues Certificate does not bar any competent authority to take action under their prevailing act/rules.",
+          "In case any discrepancies in the amount deposited are discovered by the Municipal Corporation/Council at any stage, it shall be the responsibility of the owner to deposit the differential amount as notified by the Municipal Corporation/Council, which will have the full right to recover the same.",
+          "This certificate is only for the purpose of municipal dues and this certificate is not a proof of ownership."
+        ],
+        "fontSize": 9.5,
+        "lineHeight": 1.25,
+        "margin": [
+          0,
+          0,
+          0,
+          18
+        ]
+      },
+      {
+        "stack": [
+          {
+            "text": "Approved By",
+            "bold": true,
+            "fontSize": 10
+          },
+          {
+            "text": "Issuing Authority",
+            "bold": true,
+            "fontSize": 10,
+            "margin": [
+              0,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "text": "{{ulbName}}",
+            "bold": true,
+            "fontSize": 10,
+            "margin": [
+              0,
+              2,
+              0,
+              0
+            ]
+          }
+        ],
+        "alignment": "right",
+        "margin": [
+          0,
+          0,
+          0,
+          20
+        ]
+      },
+      {
+        "text": "Note:-",
+        "bold": false,
+        "fontSize": 8.5,
+        "margin": [
+          0,
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "ol": [
+          "The authenticity of this document can be verified by scanning the QR code mentioned on the document.",
+          "The responsibility of verification of this document before accepting the same for any legal purposes would rest with the Institution / Organization / Company or any other Entity where this document is produced.",
+          "This is computer generated certificate and does not require hand written signature.",
+          "In case of any discrepancy please inform the issuing authority of the certificate."
+        ],
+        "fontSize": 8.5,
+        "color": "#334155"
+      }
+    ]
+  }
+}

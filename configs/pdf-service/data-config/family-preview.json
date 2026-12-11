@@ -1,0 +1,1226 @@
+{
+  "key": "family-preview",
+  "documentType": "FAMILYPREVIEW",
+  "DataConfigs": {
+    "moduleName": "family-services",
+    "version": "1.0.0",
+    "baseKeyPath": "$.Family",
+    "entityIdPath": "$.tenantId",
+    "isCommonTableBorderRequired": true,
+    "mappings": [
+      {
+        "mappings": [
+          {
+            "direct": [
+              {
+                "variable": "logoImage",
+                "url": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+                "type": "image"
+              },
+              {
+                "variable": "tenantId",
+                "value": {
+                  "path": "$.tenantId"
+                }
+              },
+              {
+                "variable": "headName",
+                "value": {
+                  "path": "$.headName"
+                }
+              },
+              {
+                "variable": "category",
+                "value": {
+                  "path": "$.category"
+                },
+                "localisation": {
+                  "required": true,
+                  "prefix": null,
+                  "module": "rainmaker-profile"
+                }
+              },
+              {
+                "variable": "familyType",
+                "value": {
+                  "path": "$.familyType"
+                },
+                "localisation": {
+                  "required": true,
+                  "prefix": null,
+                  "module": "rainmaker-profile"
+                }
+              },
+              {
+                "variable": "familySource",
+                "value": {
+                  "path": "$.familySource"
+                },
+                "localisation": {
+                  "required": true,
+                  "prefix": null,
+                  "module": "rainmaker-profile"
+                }
+              },
+              {
+                "variable": "familyOccupation",
+                "value": {
+                  "path": "$.occupation"
+                },
+                "localisation": {
+                  "required": true,
+                  "prefix": null,
+                  "module": "rainmaker-profile"
+                }
+              },
+              {
+                "variable": "addressType",
+                "value": {
+                  "path": "$.addressDetails[0].addressType"
+                },
+                "localisation": {
+                  "required": true,
+                  "prefix": null,
+                  "module": "rainmaker-profile"
+                }
+              },
+              {
+                "variable": "houseNo",
+                "value": {
+                  "path": "$.addressDetails[0].houseNo"
+                }
+              },
+              {
+                "variable": "addressLine1",
+                "value": {
+                  "path": "$.addressDetails[0].addressLine1"
+                }
+              },
+              {
+                "variable": "addressLine2",
+                "value": {
+                  "path": "$.addressDetails[0].addressLine2"
+                }
+              },
+              {
+                "variable": "streetName",
+                "value": {
+                  "path": "$.addressDetails[0].streetName"
+                }
+              },
+              {
+                "variable": "landmark",
+                "value": {
+                  "path": "$.addressDetails[0].landmark"
+                }
+              },
+              {
+                "variable": "city",
+                "value": {
+                  "path": "$.addressDetails[0].city"
+                }
+              },
+              {
+                "variable": "ward",
+                "value": {
+                  "path": "$.addressDetails[0].locality"
+                }
+              },
+              {
+                "variable": "pincode",
+                "value": {
+                  "path": "$.addressDetails[0].pincode"
+                }
+              },
+              {
+                "variable": "propertyOwnership",
+                "value": {
+                  "path": "$.addressDetails[0].propertyOwnership"
+                },
+                "localisation": {
+                  "required": true,
+                  "prefix": null,
+                  "module": "rainmaker-common"
+                }
+              },
+              {
+                "variable": "ownsResidenceProperty",
+                "value": {
+                  "path": "$.addressDetails[0].ownsResidenceProperty"
+                }
+              },
+              {
+                "variable": "electricityConsumerNo",
+                "value": {
+                  "path": "$.addressDetails[0].electricityConsumerNo"
+                }
+              },
+              {
+                "variable": "electricityProvider",
+                "value": {
+                  "path": "$.addressDetails[0].electricityProvider"
+                }
+              },
+              {
+                "variable": "membersList",
+                "value": {
+                  "path": "$.members[*]"
+                },
+                "type": "array",
+                "format": {
+                  "type": "string",
+                  "scema": [
+                    {
+                      "variable": "name",
+                      "value": "name"
+                    },
+                    {
+                      "variable": "gender",
+                      "value": "gender",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "dob",
+                      "value": "dob",
+                      "type": "date",
+                      "format": "DD/MM/YYYY"
+                    },
+                    {
+                      "variable": "relationshipWithHead",
+                      "value": "relationshipWithHead",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "isHead",
+                      "value": "isHead"
+                    },
+                    {
+                      "variable": "mobileNumber",
+                      "value": "mobileNumber"
+                    },
+                    {
+                      "variable": "emailId",
+                      "value": "citizenDetails.emailId"
+                    },
+                    {
+                      "variable": "aadhaarNumber",
+                      "value": "citizenDetails.aadhaarNumber"
+                    },
+                    {
+                      "variable": "caste",
+                      "value": "citizenDetails.caste",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "isIdentityVerified",
+                      "value": "citizenDetails.isIdentityVerified"
+                    },
+                    {
+                      "variable": "identityVerifiedSource",
+                      "value": "citizenDetails.identityVerifiedSource",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "identityVerifiedDate",
+                      "value": "citizenDetails.identityVerifiedDate",
+                      "type": "date",
+                      "format": "DD/MM/YYYY"
+                    },
+                    {
+                      "variable": "residingInIndia",
+                      "value": "residingInIndia"
+                    },
+                    {
+                      "variable": "maritalStatus",
+                      "value": "maritalStatus",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "isDivyang",
+                      "value": "isDivyang"
+                    },
+                    {
+                      "variable": "divyangStatus",
+                      "value": "divyangStatus",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "divyangType",
+                      "value": "divyangType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "divyangPercentage",
+                      "value": "divyangPercentage"
+                    },
+                    {
+                      "variable": "divyangCertificateIssuedBy",
+                      "value": "divyangCertificateIssuedBy",
+                      "localisation": {
+                        "required": true,
+                        "prefix": "FAMILY_CERTIFICATE_ISSUER",
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "divyangCertificateValidity",
+                      "value": "divyangCertificateValidity"
+                    },
+                    {
+                      "variable": "isVoterInState",
+                      "value": "isVoterInState"
+                    },
+                    {
+                      "variable": "voterIdNumber",
+                      "value": "voterIdNumber"
+                    },
+                    {
+                      "variable": "voterElectoralRegistrationOfficer",
+                      "value": "voterElectoralRegistrationOfficer"
+                    },
+                    {
+                      "variable": "rel0Type",
+                      "value": "relationDetails[0].relationType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "rel0First",
+                      "value": "relationDetails[0].firstName"
+                    },
+                    {
+                      "variable": "rel0Last",
+                      "value": "relationDetails[0].lastName"
+                    },
+                    {
+                      "variable": "rel0Alive",
+                      "value": "relationDetails[0].isAlive"
+                    },
+                    {
+                      "variable": "rel0Aadhaar",
+                      "value": "relationDetails[0].aadhaarNumber"
+                    },
+                    {
+                      "variable": "rel0DeathDate",
+                      "value": "relationDetails[0].deathDate"
+                    },
+                    {
+                      "variable": "rel1Type",
+                      "value": "relationDetails[1].relationType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "rel1First",
+                      "value": "relationDetails[1].firstName"
+                    },
+                    {
+                      "variable": "rel1Last",
+                      "value": "relationDetails[1].lastName"
+                    },
+                    {
+                      "variable": "rel1Alive",
+                      "value": "relationDetails[1].isAlive"
+                    },
+                    {
+                      "variable": "rel1Aadhaar",
+                      "value": "relationDetails[1].aadhaarNumber"
+                    },
+                    {
+                      "variable": "rel1DeathDate",
+                      "value": "relationDetails[1].deathDate"
+                    },
+                    {
+                      "variable": "rel2Type",
+                      "value": "relationDetails[2].relationType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "rel2First",
+                      "value": "relationDetails[2].firstName"
+                    },
+                    {
+                      "variable": "rel2Last",
+                      "value": "relationDetails[2].lastName"
+                    },
+                    {
+                      "variable": "rel2Alive",
+                      "value": "relationDetails[2].isAlive"
+                    },
+                    {
+                      "variable": "rel2Aadhaar",
+                      "value": "relationDetails[2].aadhaarNumber"
+                    },
+                    {
+                      "variable": "rel2DeathDate",
+                      "value": "relationDetails[2].deathDate"
+                    },
+                    {
+                      "variable": "rel3Type",
+                      "value": "relationDetails[3].relationType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "rel3First",
+                      "value": "relationDetails[3].firstName"
+                    },
+                    {
+                      "variable": "rel3Last",
+                      "value": "relationDetails[3].lastName"
+                    },
+                    {
+                      "variable": "rel3Alive",
+                      "value": "relationDetails[3].isAlive"
+                    },
+                    {
+                      "variable": "rel3Aadhaar",
+                      "value": "relationDetails[3].aadhaarNumber"
+                    },
+                    {
+                      "variable": "rel3DeathDate",
+                      "value": "relationDetails[3].deathDate"
+                    },
+                    {
+                      "variable": "occupation",
+                      "value": "incomes[0].sourceOfIncome",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "memberIncome",
+                      "value": "incomes[0].annualIncome"
+                    },
+                    {
+                      "variable": "income0IdType",
+                      "value": "incomes[0].identifierType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "income0IdVal",
+                      "value": "incomes[0].identifierValue"
+                    },
+                    {
+                      "variable": "income0HasPan",
+                      "value": "incomes[0].hasPanCard"
+                    },
+                    {
+                      "variable": "income0Verified",
+                      "value": "incomes[0].isVerified"
+                    },
+                    {
+                      "variable": "occupation2",
+                      "value": "incomes[1].sourceOfIncome",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "memberIncome2",
+                      "value": "incomes[1].annualIncome"
+                    },
+                    {
+                      "variable": "income1IdType",
+                      "value": "incomes[1].identifierType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "income1IdVal",
+                      "value": "incomes[1].identifierValue"
+                    },
+                    {
+                      "variable": "income1HasPan",
+                      "value": "incomes[1].hasPanCard"
+                    },
+                    {
+                      "variable": "income1Verified",
+                      "value": "incomes[1].isVerified"
+                    },
+                    {
+                      "variable": "occupation3",
+                      "value": "incomes[2].sourceOfIncome",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "memberIncome3",
+                      "value": "incomes[2].annualIncome"
+                    },
+                    {
+                      "variable": "income2IdType",
+                      "value": "incomes[2].identifierType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "income2IdVal",
+                      "value": "incomes[2].identifierValue"
+                    },
+                    {
+                      "variable": "income2HasPan",
+                      "value": "incomes[2].hasPanCard"
+                    },
+                    {
+                      "variable": "income2Verified",
+                      "value": "incomes[2].isVerified"
+                    },
+                    {
+                      "variable": "occupation4",
+                      "value": "incomes[3].sourceOfIncome",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "memberIncome4",
+                      "value": "incomes[3].annualIncome"
+                    },
+                    {
+                      "variable": "income3IdType",
+                      "value": "incomes[3].identifierType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "income3IdVal",
+                      "value": "incomes[3].identifierValue"
+                    },
+                    {
+                      "variable": "income3HasPan",
+                      "value": "incomes[3].hasPanCard"
+                    },
+                    {
+                      "variable": "income3Verified",
+                      "value": "incomes[3].isVerified"
+                    },
+                    {
+                      "variable": "veh0Number",
+                      "value": "vehicles[0].vehicleNumber"
+                    },
+                    {
+                      "variable": "veh0Type",
+                      "value": "vehicles[0].vehicleType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "veh0Category",
+                      "value": "vehicles[0].category",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "veh0Fuel",
+                      "value": "vehicles[0].fuelType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "veh0Purchase",
+                      "value": "vehicles[0].purchaseDate"
+                    },
+                    {
+                      "variable": "veh1Number",
+                      "value": "vehicles[1].vehicleNumber"
+                    },
+                    {
+                      "variable": "veh1Type",
+                      "value": "vehicles[1].vehicleType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "veh1Category",
+                      "value": "vehicles[1].category",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "veh1Fuel",
+                      "value": "vehicles[1].fuelType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "veh1Purchase",
+                      "value": "vehicles[1].purchaseDate"
+                    },
+                    {
+                      "variable": "veh2Number",
+                      "value": "vehicles[2].vehicleNumber"
+                    },
+                    {
+                      "variable": "veh2Type",
+                      "value": "vehicles[2].vehicleType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "veh2Category",
+                      "value": "vehicles[2].category",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "veh2Fuel",
+                      "value": "vehicles[2].fuelType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "veh2Purchase",
+                      "value": "vehicles[2].purchaseDate"
+                    },
+                    {
+                      "variable": "veh3Number",
+                      "value": "vehicles[3].vehicleNumber"
+                    },
+                    {
+                      "variable": "veh3Type",
+                      "value": "vehicles[3].vehicleType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "veh3Category",
+                      "value": "vehicles[3].category",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "veh3Fuel",
+                      "value": "vehicles[3].fuelType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "veh3Purchase",
+                      "value": "vehicles[3].purchaseDate"
+                    },
+                    {
+                      "variable": "prop0Id",
+                      "value": "properties[0].propertyId"
+                    },
+                    {
+                      "variable": "prop0LocalityType",
+                      "value": "properties[0].localityType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "prop0OwnershipType",
+                      "value": "properties[0].ownershipType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "prop0UrbanId",
+                      "value": "properties[0].urbanPropertyDetail.upyogPropertyId"
+                    },
+                    {
+                      "variable": "prop0UrbanAddr",
+                      "value": "properties[0].urbanPropertyDetail.urbanAddress"
+                    },
+                    {
+                      "variable": "prop0UrbanTax",
+                      "value": "properties[0].urbanPropertyDetail.propertyTaxAmount"
+                    },
+                    {
+                      "variable": "prop0RuralAddr",
+                      "value": "properties[0].ruralPropertyDetail.propertyAddress"
+                    },
+                    {
+                      "variable": "prop0RuralVillage",
+                      "value": "properties[0].ruralPropertyDetail.villageName"
+                    },
+                    {
+                      "variable": "prop0RuralPanchayat",
+                      "value": "properties[0].ruralPropertyDetail.gramPanchayat"
+                    },
+                    {
+                      "variable": "prop0RuralWard",
+                      "value": "properties[0].ruralPropertyDetail.wardNumber"
+                    },
+                    {
+                      "variable": "prop0RuralType",
+                      "value": "properties[0].ruralPropertyDetail.propertyType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "prop0RuralUsage",
+                      "value": "properties[0].ruralPropertyDetail.propertyUsage",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "prop0RuralSurvey",
+                      "value": "properties[0].ruralPropertyDetail.surveyNumber"
+                    },
+                    {
+                      "variable": "prop0DeclConfirmed",
+                      "value": "properties[0].declarationConfirmed"
+                    },
+                    {
+                      "variable": "prop1Id",
+                      "value": "properties[1].propertyId"
+                    },
+                    {
+                      "variable": "prop1LocalityType",
+                      "value": "properties[1].localityType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "prop1OwnershipType",
+                      "value": "properties[1].ownershipType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "prop1UrbanId",
+                      "value": "properties[1].urbanPropertyDetail.upyogPropertyId"
+                    },
+                    {
+                      "variable": "prop1UrbanAddr",
+                      "value": "properties[1].urbanPropertyDetail.urbanAddress"
+                    },
+                    {
+                      "variable": "prop1UrbanTax",
+                      "value": "properties[1].urbanPropertyDetail.propertyTaxAmount"
+                    },
+                    {
+                      "variable": "prop1RuralAddr",
+                      "value": "properties[1].ruralPropertyDetail.propertyAddress"
+                    },
+                    {
+                      "variable": "prop1RuralVillage",
+                      "value": "properties[1].ruralPropertyDetail.villageName"
+                    },
+                    {
+                      "variable": "prop1RuralPanchayat",
+                      "value": "properties[1].ruralPropertyDetail.gramPanchayat"
+                    },
+                    {
+                      "variable": "prop1RuralWard",
+                      "value": "properties[1].ruralPropertyDetail.wardNumber"
+                    },
+                    {
+                      "variable": "prop1RuralType",
+                      "value": "properties[1].ruralPropertyDetail.propertyType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "prop1RuralUsage",
+                      "value": "properties[1].ruralPropertyDetail.propertyUsage",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "prop1RuralSurvey",
+                      "value": "properties[1].ruralPropertyDetail.surveyNumber"
+                    },
+                    {
+                      "variable": "prop1DeclConfirmed",
+                      "value": "properties[1].declarationConfirmed"
+                    },
+                    {
+                      "variable": "prop2Id",
+                      "value": "properties[2].propertyId"
+                    },
+                    {
+                      "variable": "prop2LocalityType",
+                      "value": "properties[2].localityType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "prop2OwnershipType",
+                      "value": "properties[2].ownershipType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "prop2UrbanId",
+                      "value": "properties[2].urbanPropertyDetail.upyogPropertyId"
+                    },
+                    {
+                      "variable": "prop2UrbanAddr",
+                      "value": "properties[2].urbanPropertyDetail.urbanAddress"
+                    },
+                    {
+                      "variable": "prop2UrbanTax",
+                      "value": "properties[2].urbanPropertyDetail.propertyTaxAmount"
+                    },
+                    {
+                      "variable": "prop2RuralAddr",
+                      "value": "properties[2].ruralPropertyDetail.propertyAddress"
+                    },
+                    {
+                      "variable": "prop2RuralVillage",
+                      "value": "properties[2].ruralPropertyDetail.villageName"
+                    },
+                    {
+                      "variable": "prop2RuralPanchayat",
+                      "value": "properties[2].ruralPropertyDetail.gramPanchayat"
+                    },
+                    {
+                      "variable": "prop2RuralWard",
+                      "value": "properties[2].ruralPropertyDetail.wardNumber"
+                    },
+                    {
+                      "variable": "prop2RuralType",
+                      "value": "properties[2].ruralPropertyDetail.propertyType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "prop2RuralUsage",
+                      "value": "properties[2].ruralPropertyDetail.propertyUsage",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "prop2RuralSurvey",
+                      "value": "properties[2].ruralPropertyDetail.surveyNumber"
+                    },
+                    {
+                      "variable": "prop2DeclConfirmed",
+                      "value": "properties[2].declarationConfirmed"
+                    },
+                    {
+                      "variable": "agri0District",
+                      "value": "agricultureLandDetails[0].district",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "agri0Block",
+                      "value": "agricultureLandDetails[0].blockTown",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "agri0Village",
+                      "value": "agricultureLandDetails[0].wardVillage",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "agri0Value",
+                      "value": "agricultureLandDetails[0].landValue"
+                    },
+                    {
+                      "variable": "agri0Unit",
+                      "value": "agricultureLandDetails[0].landUnit",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "agri1District",
+                      "value": "agricultureLandDetails[1].district",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "agri1Block",
+                      "value": "agricultureLandDetails[1].blockTown",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "agri1Village",
+                      "value": "agricultureLandDetails[1].wardVillage",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "agri1Value",
+                      "value": "agricultureLandDetails[1].landValue"
+                    },
+                    {
+                      "variable": "agri1Unit",
+                      "value": "agricultureLandDetails[1].landUnit",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "agri2District",
+                      "value": "agricultureLandDetails[2].district",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "agri2Block",
+                      "value": "agricultureLandDetails[2].blockTown",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "agri2Village",
+                      "value": "agricultureLandDetails[2].wardVillage",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "agri2Value",
+                      "value": "agricultureLandDetails[2].landValue"
+                    },
+                    {
+                      "variable": "agri2Unit",
+                      "value": "agricultureLandDetails[2].landUnit",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "bank0Name",
+                      "value": "bankDetails[0].bankName"
+                    },
+                    {
+                      "variable": "bank0Branch",
+                      "value": "bankDetails[0].bankBranchName"
+                    },
+                    {
+                      "variable": "bank0Holder",
+                      "value": "bankDetails[0].accountHolderName"
+                    },
+                    {
+                      "variable": "bank0AccNo",
+                      "value": "bankDetails[0].accountNo"
+                    },
+                    {
+                      "variable": "bank0Ifsc",
+                      "value": "bankDetails[0].ifscCode"
+                    },
+                    {
+                      "variable": "bank1Name",
+                      "value": "bankDetails[1].bankName"
+                    },
+                    {
+                      "variable": "bank1Branch",
+                      "value": "bankDetails[1].bankBranchName"
+                    },
+                    {
+                      "variable": "bank1Holder",
+                      "value": "bankDetails[1].accountHolderName"
+                    },
+                    {
+                      "variable": "bank1AccNo",
+                      "value": "bankDetails[1].accountNo"
+                    },
+                    {
+                      "variable": "bank1Ifsc",
+                      "value": "bankDetails[1].ifscCode"
+                    },
+                    {
+                      "variable": "edu0Qual",
+                      "value": "educationalDetails[0].educationQualification",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "edu0Inst",
+                      "value": "educationalDetails[0].institutionName"
+                    },
+                    {
+                      "variable": "edu0Year",
+                      "value": "educationalDetails[0].passingYear"
+                    },
+                    {
+                      "variable": "edu1Qual",
+                      "value": "educationalDetails[1].educationQualification",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "edu1Inst",
+                      "value": "educationalDetails[1].institutionName"
+                    },
+                    {
+                      "variable": "edu1Year",
+                      "value": "educationalDetails[1].passingYear"
+                    },
+                    {
+                      "variable": "pob0AreaType",
+                      "value": "pobDetails[0].areaType",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-common"
+                      }
+                    },
+                    {
+                      "variable": "pob0City",
+                      "value": "pobDetails[0].city"
+                    },
+                    {
+                      "variable": "pob0District",
+                      "value": "pobDetails[0].district",
+                      "localisation": {
+                        "required": true,
+                        "prefix": null,
+                        "module": "rainmaker-profile"
+                      }
+                    },
+                    {
+                      "variable": "pob0Locality",
+                      "value": "pobDetails[0].locality"
+                    },
+                    {
+                      "variable": "pob0Village",
+                      "value": "pobDetails[0].village"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "derived": [
+              {
+                "variable": "familyIncome",
+                "formula": "0 {{#membersList}}+{{memberIncome}}+{{memberIncome2}}+{{memberIncome3}}+{{memberIncome4}}{{/membersList}}"
+              },
+              {
+                "variable": "fmtVal",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var v=r(t).trim();return (!v||v===na)?em:v}}"
+              },
+              {
+                "variable": "fmtDivyang",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var p=r(t).trim().split('::').map(function(x){return x.trim()});var tp=p[0]||'';var pc=p[1]||'';var st=p[2]||'';if(!tp||tp===na)return em;var extra=[];if(pc&&pc!==na)extra.push(pc+'%');if(st&&st!==na)extra.push(st);return extra.length?tp+' ('+extra.join(', ')+')':tp}}"
+              },
+              {
+                "variable": "fmtCert",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var dash=String.fromCharCode(45);var p=r(t).trim().split('::').map(function(x){return x.trim()});var by=p[0]||'';var dt=p[1]||'';if(dt&&dt!==na){var dp=dt.split(dash);if(dp.length===3&&dp[0].length===4)dt=dp[2]+'/'+dp[1]+'/'+dp[0]}var out=[];if(by&&by!==na)out.push(by);if(dt&&dt!==na)out.push(dt);return out.length?out.join(' / '):em}}"
+              },
+              {
+                "variable": "calcAge",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var v=r(t).trim().split('/');if(v.length!==3)return em;var b=new Date(Number(v[2]),Number(v[1])-1,Number(v[0]));if(isNaN(b.getTime()))return em;var n=new Date();var a=n.getFullYear()-b.getFullYear();var m=n.getMonth()-b.getMonth();if(m<0||(m===0&&n.getDate()<b.getDate()))a=a-1;return a<0?em:String(a)}}"
+              },
+              {
+                "variable": "maskAadhaar",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var d=String.fromCharCode(45);var v=r(t).trim();if(!v||v===na)return em;return v.length>=4?'XXXX'+d+'XXXX'+d+v.slice(-4):v}}"
+              },
+              {
+                "variable": "cleanName",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var p=r(t).trim().split(' ').filter(function(x){return x&&x!==na});return p.length?p.join(' '):em}}"
+              },
+              {
+                "variable": "district",
+                "formula": "(function(){var rt='{{{tenantId}}}';var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);if(!rt||rt===na)return em;var p=rt.split('.');return p.length>1&&p[1]?p[1]:rt})()"
+              },
+              {
+                "variable": "memberNo",
+                "formula": "(function(){var c=0;return function(){return function(t,r){c=c+1;return String(c)}}})()"
+              },
+              {
+                "variable": "fmtRupee",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var v=r(t).trim();if(!v||v===na)return em;var num=Number(v);if(isNaN(num))return v;return String.fromCharCode(8377)+' '+num.toLocaleString('en'+String.fromCharCode(45)+'IN')}}"
+              },
+              {
+                "variable": "fmtId",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var p=r(t).trim().split('::').map(function(x){return x.trim()});var tp=p[0]||'';var vl=p[1]||'';if((!tp||tp===na)&&(!vl||vl===na))return em;if(tp&&tp!==na&&vl&&vl!==na)return tp+' ('+vl+')';return (tp&&tp!==na)?tp:vl}}"
+              },
+              {
+                "variable": "fmtPropId",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var p=r(t).trim().split('::').map(function(x){return x.trim()});if(p[0]&&p[0]!==na)return p[0];if(p[1]&&p[1]!==na)return p[1];return em}}"
+              },
+              {
+                "variable": "fmtPropAddr",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var p=r(t).trim().split('::').map(function(x){return x.trim()}).filter(function(x){return x&&x!==na});return p.length?p.join(', '):em}}"
+              },
+              {
+                "variable": "fmtDateStr",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var dash=String.fromCharCode(45);var v=r(t).trim();if(!v||v===na)return em;var p=v.split(dash);if(p.length===3&&p[0].length===4)return p[2]+'/'+p[1]+'/'+p[0];return v}}"
+              },
+              {
+                "variable": "buildRows",
+                "formula": "function(){return function(t,r){var na=String.fromCharCode(78,65);var em=String.fromCharCode(8212);var raw=r(t).trim();var rawRows=raw.split('||');var out=[];var colCount=1;for(var i=0;i<rawRows.length;i=i+1){var cols=rawRows[i].split('^^').map(function(x){var s=x.trim();return (!s||s===na)?em:s});if(i===0&&cols.length>0)colCount=cols.length;var key0=cols[0]||'';var key1=cols.length>1?(cols[1]||''):'';var valid=(key0&&key0!==em)||(key1&&key1!==em&&key1!=='Yes'&&key1!=='No');if(valid){var cells=[];for(var j=0;j<cols.length;j=j+1){cells.push({text:(cols[j]||em),style:'tableBodyLeft'})}out.push(JSON.stringify(cells))}}if(!out.length){var emptyRow=[{text:'No Details Available',colSpan:colCount,style:'emptyRow'}];for(var k=1;k<colCount;k=k+1){emptyRow.push({})}return JSON.stringify(emptyRow)}return out.join('')}}"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

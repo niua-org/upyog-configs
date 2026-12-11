@@ -1,0 +1,576 @@
+{
+  "key": "family-preview",
+  "config": {
+    "pageSize": "A4",
+    "pageMargins": [
+      22,
+      22,
+      22,
+      22
+    ],
+    "defaultStyle": {
+      "font": "Cambay",
+      "fontSize": 7.5,
+      "color": "#1B2430"
+    },
+    "content": [
+      {
+        "table": {
+          "widths": [
+            65,
+            "*",
+            85
+          ],
+          "body": [
+            [
+              {
+                "image": "{{logoImage}}",
+                "width": 55,
+                "height": 32,
+                "alignment": "left"
+              },
+              {
+                "stack": [
+                  {
+                    "text": "Urban Platform for DeliverY of Online Governance (UPYOG)",
+                    "fontSize": 10.5,
+                    "bold": true,
+                    "color": "#1B2430",
+                    "alignment": "center"
+                  },
+                  {
+                    "text": "Family Application Details — Preview",
+                    "fontSize": 12,
+                    "bold": true,
+                    "color": "#1B2430",
+                    "alignment": "center",
+                    "margin": [
+                      0,
+                      2,
+                      0,
+                      0
+                    ]
+                  }
+                ]
+              },
+              {
+                "table": {
+                  "widths": [
+                    "*"
+                  ],
+                  "body": [
+                    [
+                      {
+                        "text": "DRAFT PREVIEW",
+                        "fontSize": 7.5,
+                        "bold": true,
+                        "color": "#991B1B",
+                        "fillColor": "#FEE2E2",
+                        "alignment": "center",
+                        "margin": [
+                          4,
+                          4,
+                          4,
+                          4
+                        ]
+                      }
+                    ]
+                  ]
+                },
+                "layout": "noBorders",
+                "margin": [
+                  0,
+                  6,
+                  0,
+                  0
+                ]
+              }
+            ]
+          ]
+        },
+        "layout": "noBorders",
+        "margin": [
+          0,
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "table": {
+          "dontBreakRows": true,
+          "widths": [
+            "*"
+          ],
+          "body": [
+            [
+              {
+                "stack": [
+                  {
+                    "table": {
+                      "widths": [
+                        3,
+                        "*"
+                      ],
+                      "body": [
+                        [
+                          {
+                            "text": "",
+                            "fillColor": "#B91C1C"
+                          },
+                          {
+                            "text": "Family Details",
+                            "style": "cardHeading",
+                            "margin": [
+                              6,
+                              1,
+                              0,
+                              1
+                            ]
+                          }
+                        ]
+                      ]
+                    },
+                    "layout": "noBorders",
+                    "margin": [
+                      0,
+                      0,
+                      0,
+                      6
+                    ]
+                  },
+                  {
+                    "table": {
+                      "widths": [
+                        "25%",
+                        "25%",
+                        "25%",
+                        "25%"
+                      ],
+                      "body": [
+                        [
+                          {
+                            "stack": [
+                              {
+                                "text": "HEAD OF FAMILY",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{headName}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "FAMILY CATEGORY",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{category}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "OCCUPATION",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{familyOccupation}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "FAMILY INCOME",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtRupee}}{{{familyIncome}}}{{/fmtRupee}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          }
+                        ]
+                      ]
+                    },
+                    "layout": "noBorders"
+                  }
+                ],
+                "margin": [
+                  8,
+                  7,
+                  8,
+                  7
+                ]
+              }
+            ]
+          ]
+        },
+        "layout": {},
+        "margin": [
+          0,
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "table": {
+          "dontBreakRows": true,
+          "widths": [
+            "*"
+          ],
+          "body": [
+            [
+              {
+                "stack": [
+                  {
+                    "table": {
+                      "widths": [
+                        3,
+                        "*"
+                      ],
+                      "body": [
+                        [
+                          {
+                            "text": "",
+                            "fillColor": "#B91C1C"
+                          },
+                          {
+                            "text": "Family Address Details",
+                            "style": "cardHeading",
+                            "margin": [
+                              6,
+                              1,
+                              0,
+                              1
+                            ]
+                          }
+                        ]
+                      ]
+                    },
+                    "layout": "noBorders",
+                    "margin": [
+                      0,
+                      0,
+                      0,
+                      6
+                    ]
+                  },
+                  {
+                    "table": {
+                      "widths": [
+                        "16%",
+                        "17%",
+                        "17%",
+                        "17%",
+                        "16%",
+                        "17%"
+                      ],
+                      "body": [
+                        [
+                          {
+                            "stack": [
+                              {
+                                "text": "HOUSE NO.",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{houseNo}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "ADDRESS LINE 1",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{addressLine1}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "ADDRESS LINE 2",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{addressLine2}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "STREET NAME",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{streetName}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "LANDMARK",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{landmark}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "LOCALITY",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{ward}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          }
+                        ],
+                        [
+                          {
+                            "stack": [
+                              {
+                                "text": "CITY",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{city}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "DISTRICT",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{district}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "PINCODE",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{pincode}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "PROPERTY OWNERSHIP",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{propertyOwnership}}}{{/fmtVal}} ({{#ownsResidenceProperty}}Yes{{/ownsResidenceProperty}}{{^ownsResidenceProperty}}No{{/ownsResidenceProperty}})",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "ELECTRICITY CONSUMER NO.",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{electricityConsumerNo}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          },
+                          {
+                            "stack": [
+                              {
+                                "text": "ELECTRICITY PROVIDER",
+                                "style": "fieldLabel"
+                              },
+                              {
+                                "text": "{{#fmtVal}}{{{electricityProvider}}}{{/fmtVal}}",
+                                "style": "fieldValue"
+                              }
+                            ]
+                          }
+                        ]
+                      ]
+                    },
+                    "layout": "noBorders"
+                  }
+                ],
+                "margin": [
+                  8,
+                  7,
+                  8,
+                  7
+                ]
+              }
+            ]
+          ]
+        },
+        "layout": {},
+        "margin": [
+          0,
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "table": {
+          "widths": [
+            "*"
+          ],
+          "body": [
+            "{{#membersList}}[{\"table\":{\"headerRows\":1,\"dontBreakRows\":true,\"widths\":[\"*\"],\"body\":[[{\"table\":{\"widths\":[3,\"*\",88],\"body\":[[{\"text\":\"\",\"fillColor\":\"#B91C1C\"},{\"text\":\"Member {{#memberNo}}{{/memberNo}} – {{name}} ({{relationshipWithHead}})\",\"style\":\"cardHeading\",\"margin\":[6,2,0,2]},{\"text\":\"{{#isHead}}HEAD OF FAMILY{{/isHead}}{{^isHead}}{{/isHead}}\",\"fontSize\":6.5,\"bold\":true,\"color\":\"#991B1B\",\"fillColor\":\"{{#isHead}}#FEE2E2{{/isHead}}{{^isHead}}#F8FAFC{{/isHead}}\",\"alignment\":\"center\",\"margin\":[4,3,4,3]}]]},\"layout\":\"noBorders\",\"fillColor\":\"#F8FAFC\",\"margin\":[6,5,6,5]}],[{\"table\":{\"widths\":[\"17%\",\"17%\",\"18%\",\"14%\",\"18%\",\"16%\"],\"body\":[[{\"stack\":[{\"text\":\"NAME\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{name}}}{{/fmtVal}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"MOBILE NUMBER\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{mobileNumber}}}{{/fmtVal}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"EMAIL\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{emailId}}}{{/fmtVal}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"GENDER\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{gender}}}{{/fmtVal}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"DATE OF BIRTH (AGE)\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{dob}}}{{/fmtVal}} ({{#calcAge}}{{{dob}}}{{/calcAge}})\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"MARITAL STATUS\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{maritalStatus}}}{{/fmtVal}}\",\"style\":\"fieldValue\"}]}],[{\"stack\":[{\"text\":\"RESIDING IN INDIA\",\"style\":\"fieldLabel\"},{\"text\":\"{{#residingInIndia}}Yes{{/residingInIndia}}{{^residingInIndia}}No{{/residingInIndia}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"AADHAAR NUMBER\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{aadhaarNumber}}}{{/fmtVal}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"CASTE / CATEGORY\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{caste}}}{{/fmtVal}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"IDENTITY VERIFIED\",\"style\":\"fieldLabel\"},{\"text\":\"{{#isIdentityVerified}}Yes{{/isIdentityVerified}}{{^isIdentityVerified}}No{{/isIdentityVerified}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"VERIFIED SOURCE\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{identityVerifiedSource}}}{{/fmtVal}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"VERIFIED DATE\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{identityVerifiedDate}}}{{/fmtVal}}\",\"style\":\"fieldValue\"}]}],[{\"stack\":[{\"text\":\"DIVYANG / HANDICAPPED\",\"style\":\"fieldLabel\"},{\"text\":\"{{#isDivyang}}Yes{{/isDivyang}}{{^isDivyang}}No{{/isDivyang}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"DIVYANG TYPE / STATUS\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtDivyang}}{{{divyangType}}}::{{{divyangPercentage}}}::{{{divyangStatus}}}{{/fmtDivyang}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"CERT. ISSUED / VALIDITY\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtCert}}{{{divyangCertificateIssuedBy}}}::{{{divyangCertificateValidity}}}{{/fmtCert}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"VOTER IN STATE\",\"style\":\"fieldLabel\"},{\"text\":\"{{#isVoterInState}}Yes{{/isVoterInState}}{{^isVoterInState}}No{{/isVoterInState}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"VOTER ID NUMBER\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{voterIdNumber}}}{{/fmtVal}}\",\"style\":\"fieldValue\"}]},{\"stack\":[{\"text\":\"ELECTORAL OFFICER\",\"style\":\"fieldLabel\"},{\"text\":\"{{#fmtVal}}{{{voterElectoralRegistrationOfficer}}}{{/fmtVal}}\",\"style\":\"fieldValue\"}]}]]},\"layout\":\"noBorders\",\"margin\":[8,6,8,6]}],[{\"stack\":[{\"text\":\"Family Relation Details\",\"style\":\"subCardHeading\",\"margin\":[0,0,0,4]},{\"table\":{\"headerRows\":1,\"dontBreakRows\":true,\"widths\":[\"14%\",\"28%\",\"10%\",\"26%\",\"22%\"],\"body\":[[{\"text\":\"RELATION\",\"style\":\"tableHeaderLeft\"},{\"text\":\"NAME\",\"style\":\"tableHeaderLeft\"},{\"text\":\"ALIVE\",\"style\":\"tableHeaderLeft\"},{\"text\":\"AADHAAR NUMBER\",\"style\":\"tableHeaderLeft\"},{\"text\":\"DEATH DATE\",\"style\":\"tableHeaderLeft\"}],\"{{#buildRows}}{{rel0Type}}^^ {{#cleanName}}{{{rel0First}}} {{{rel0Last}}}{{/cleanName}} ^^ {{#rel0Alive}}Yes{{/rel0Alive}}{{^rel0Alive}}No{{/rel0Alive}} ^^ {{#fmtVal}}{{{rel0Aadhaar}}}{{/fmtVal}} ^^ {{#fmtDateStr}}{{{rel0DeathDate}}}{{/fmtDateStr}} || {{rel1Type}}^^ {{#cleanName}}{{{rel1First}}} {{{rel1Last}}}{{/cleanName}} ^^ {{#rel1Alive}}Yes{{/rel1Alive}}{{^rel1Alive}}No{{/rel1Alive}} ^^ {{#fmtVal}}{{{rel1Aadhaar}}}{{/fmtVal}} ^^ {{#fmtDateStr}}{{{rel1DeathDate}}}{{/fmtDateStr}} || {{rel2Type}}^^ {{#cleanName}}{{{rel2First}}} {{{rel2Last}}}{{/cleanName}} ^^ {{#rel2Alive}}Yes{{/rel2Alive}}{{^rel2Alive}}No{{/rel2Alive}} ^^ {{#fmtVal}}{{{rel2Aadhaar}}}{{/fmtVal}} ^^ {{#fmtDateStr}}{{{rel2DeathDate}}}{{/fmtDateStr}} || {{rel3Type}}^^ {{#cleanName}}{{{rel3First}}} {{{rel3Last}}}{{/cleanName}} ^^ {{#rel3Alive}}Yes{{/rel3Alive}}{{^rel3Alive}}No{{/rel3Alive}} ^^ {{#fmtVal}}{{{rel3Aadhaar}}}{{/fmtVal}} ^^ {{#fmtDateStr}}{{{rel3DeathDate}}}{{/fmtDateStr}}{{/buildRows}}\"]},\"layout\":\"lightHorizontalLines\"}],\"margin\":[8,5,8,5]}],[{\"stack\":[{\"text\":\"Family Income Details\",\"style\":\"subCardHeading\",\"margin\":[0,0,0,4]},{\"table\":{\"headerRows\":1,\"dontBreakRows\":true,\"widths\":[\"22%\",\"20%\",\"28%\",\"15%\",\"15%\"],\"body\":[[{\"text\":\"OCCUPATION\",\"style\":\"tableHeaderLeft\"},{\"text\":\"ANNUAL INCOME\",\"style\":\"tableHeaderLeft\"},{\"text\":\"IDENTIFIER\",\"style\":\"tableHeaderLeft\"},{\"text\":\"HAS PAN CARD\",\"style\":\"tableHeaderLeft\"},{\"text\":\"VERIFIED\",\"style\":\"tableHeaderLeft\"}],\"{{#buildRows}}{{occupation}}^^ {{#fmtRupee}}{{{memberIncome}}}{{/fmtRupee}} ^^ {{#fmtId}}{{{income0IdType}}}::{{{income0IdVal}}}{{/fmtId}} ^^ {{#income0HasPan}}Yes{{/income0HasPan}}{{^income0HasPan}}No{{/income0HasPan}} ^^ {{#income0Verified}}Yes{{/income0Verified}}{{^income0Verified}}No{{/income0Verified}} || {{occupation2}}^^ {{#fmtRupee}}{{{memberIncome2}}}{{/fmtRupee}} ^^ {{#fmtId}}{{{income1IdType}}}::{{{income1IdVal}}}{{/fmtId}} ^^ {{#income1HasPan}}Yes{{/income1HasPan}}{{^income1HasPan}}No{{/income1HasPan}} ^^ {{#income1Verified}}Yes{{/income1Verified}}{{^income1Verified}}No{{/income1Verified}} || {{occupation3}}^^ {{#fmtRupee}}{{{memberIncome3}}}{{/fmtRupee}} ^^ {{#fmtId}}{{{income2IdType}}}::{{{income2IdVal}}}{{/fmtId}} ^^ {{#income2HasPan}}Yes{{/income2HasPan}}{{^income2HasPan}}No{{/income2HasPan}} ^^ {{#income2Verified}}Yes{{/income2Verified}}{{^income2Verified}}No{{/income2Verified}} || {{occupation4}}^^ {{#fmtRupee}}{{{memberIncome4}}}{{/fmtRupee}} ^^ {{#fmtId}}{{{income3IdType}}}::{{{income3IdVal}}}{{/fmtId}} ^^ {{#income3HasPan}}Yes{{/income3HasPan}}{{^income3HasPan}}No{{/income3HasPan}} ^^ {{#income3Verified}}Yes{{/income3Verified}}{{^income3Verified}}No{{/income3Verified}}{{/buildRows}}\"]},\"layout\":\"lightHorizontalLines\"}],\"margin\":[8,5,8,5]}],[{\"stack\":[{\"text\":\"Family Vehicle Details\",\"style\":\"subCardHeading\",\"margin\":[0,0,0,4]},{\"table\":{\"headerRows\":1,\"dontBreakRows\":true,\"widths\":[\"22%\",\"20%\",\"20%\",\"18%\",\"20%\"],\"body\":[[{\"text\":\"VEHICLE NUMBER\",\"style\":\"tableHeaderLeft\"},{\"text\":\"VEHICLE TYPE\",\"style\":\"tableHeaderLeft\"},{\"text\":\"CATEGORY\",\"style\":\"tableHeaderLeft\"},{\"text\":\"FUEL TYPE\",\"style\":\"tableHeaderLeft\"},{\"text\":\"PURCHASE DATE\",\"style\":\"tableHeaderLeft\"}],\"{{#buildRows}}{{veh0Number}}^^ {{veh0Type}} ^^ {{veh0Category}} ^^ {{veh0Fuel}} ^^ {{#fmtDateStr}}{{{veh0Purchase}}}{{/fmtDateStr}} || {{veh1Number}}^^ {{veh1Type}} ^^ {{veh1Category}} ^^ {{veh1Fuel}} ^^ {{#fmtDateStr}}{{{veh1Purchase}}}{{/fmtDateStr}} || {{veh2Number}}^^ {{veh2Type}} ^^ {{veh2Category}} ^^ {{veh2Fuel}} ^^ {{#fmtDateStr}}{{{veh2Purchase}}}{{/fmtDateStr}} || {{veh3Number}}^^ {{veh3Type}} ^^ {{veh3Category}} ^^ {{veh3Fuel}} ^^ {{#fmtDateStr}}{{{veh3Purchase}}}{{/fmtDateStr}}{{/buildRows}}\"]},\"layout\":\"lightHorizontalLines\"}],\"margin\":[8,5,8,5]}],[{\"stack\":[{\"text\":\"Family Property Details\",\"style\":\"subCardHeading\",\"margin\":[0,0,0,4]},{\"table\":{\"headerRows\":1,\"dontBreakRows\":true,\"widths\":[\"16%\",\"8%\",\"11%\",\"18%\",\"11%\",\"7%\",\"10%\",\"8%\",\"11%\"],\"body\":[[{\"text\":\"PROPERTY ID\",\"style\":\"tableHeaderLeft\"},{\"text\":\"LOCALITY\",\"style\":\"tableHeaderLeft\"},{\"text\":\"OWNERSHIP\",\"style\":\"tableHeaderLeft\"},{\"text\":\"ADDRESS\",\"style\":\"tableHeaderLeft\"},{\"text\":\"PROPERTY TYPE\",\"style\":\"tableHeaderLeft\"},{\"text\":\"USAGE\",\"style\":\"tableHeaderLeft\"},{\"text\":\"SURVEY NO.\",\"style\":\"tableHeaderLeft\"},{\"text\":\"TAX AMT\",\"style\":\"tableHeaderLeft\"},{\"text\":\"DECL. CONFIRMED\",\"style\":\"tableHeaderLeft\"}],\"{{#buildRows}}{{#fmtPropId}}{{{prop0UrbanId}}}::{{{prop0Id}}}{{/fmtPropId}}^^ {{prop0LocalityType}} ^^ {{prop0OwnershipType}} ^^ {{#fmtPropAddr}}{{{prop0UrbanAddr}}}::{{{prop0RuralAddr}}}::{{{prop0RuralVillage}}}::{{{prop0RuralPanchayat}}}::{{{prop0RuralWard}}}{{/fmtPropAddr}} ^^ {{prop0RuralType}} ^^ {{prop0RuralUsage}} ^^ {{prop0RuralSurvey}} ^^ {{#fmtRupee}}{{{prop0UrbanTax}}}{{/fmtRupee}} ^^ {{#prop0DeclConfirmed}}Yes{{/prop0DeclConfirmed}}{{^prop0DeclConfirmed}}No{{/prop0DeclConfirmed}} || {{#fmtPropId}}{{{prop1UrbanId}}}::{{{prop1Id}}}{{/fmtPropId}}^^ {{prop1LocalityType}} ^^ {{prop1OwnershipType}} ^^ {{#fmtPropAddr}}{{{prop1UrbanAddr}}}::{{{prop1RuralAddr}}}::{{{prop1RuralVillage}}}::{{{prop1RuralPanchayat}}}::{{{prop1RuralWard}}}{{/fmtPropAddr}} ^^ {{prop1RuralType}} ^^ {{prop1RuralUsage}} ^^ {{prop1RuralSurvey}} ^^ {{#fmtRupee}}{{{prop1UrbanTax}}}{{/fmtRupee}} ^^ {{#prop1DeclConfirmed}}Yes{{/prop1DeclConfirmed}}{{^prop1DeclConfirmed}}No{{/prop1DeclConfirmed}} || {{#fmtPropId}}{{{prop2UrbanId}}}::{{{prop2Id}}}{{/fmtPropId}}^^ {{prop2LocalityType}} ^^ {{prop2OwnershipType}} ^^ {{#fmtPropAddr}}{{{prop2UrbanAddr}}}::{{{prop2RuralAddr}}}::{{{prop2RuralVillage}}}::{{{prop2RuralPanchayat}}}::{{{prop2RuralWard}}}{{/fmtPropAddr}} ^^ {{prop2RuralType}} ^^ {{prop2RuralUsage}} ^^ {{prop2RuralSurvey}} ^^ {{#fmtRupee}}{{{prop2UrbanTax}}}{{/fmtRupee}} ^^ {{#prop2DeclConfirmed}}Yes{{/prop2DeclConfirmed}}{{^prop2DeclConfirmed}}No{{/prop2DeclConfirmed}}{{/buildRows}}\"]},\"layout\":\"lightHorizontalLines\"}],\"margin\":[8,5,8,5]}],[{\"stack\":[{\"text\":\"Agriculture Land Details\",\"style\":\"subCardHeading\",\"margin\":[0,0,0,4]},{\"table\":{\"headerRows\":1,\"dontBreakRows\":true,\"widths\":[\"22%\",\"20%\",\"22%\",\"18%\",\"18%\"],\"body\":[[{\"text\":\"DISTRICT\",\"style\":\"tableHeaderLeft\"},{\"text\":\"BLOCK / TOWN\",\"style\":\"tableHeaderLeft\"},{\"text\":\"WARD / VILLAGE\",\"style\":\"tableHeaderLeft\"},{\"text\":\"LAND VALUE\",\"style\":\"tableHeaderLeft\"},{\"text\":\"UNIT\",\"style\":\"tableHeaderLeft\"}],\"{{#buildRows}}{{agri0District}}^^ {{agri0Block}} ^^ {{agri0Village}} ^^ {{agri0Value}} ^^ {{agri0Unit}} || {{agri1District}}^^ {{agri1Block}} ^^ {{agri1Village}} ^^ {{agri1Value}} ^^ {{agri1Unit}} || {{agri2District}}^^ {{agri2Block}} ^^ {{agri2Village}} ^^ {{agri2Value}} ^^ {{agri2Unit}}{{/buildRows}}\"]},\"layout\":\"lightHorizontalLines\"}],\"margin\":[8,5,8,5]}],[{\"stack\":[{\"text\":\"Bank Details\",\"style\":\"subCardHeading\",\"margin\":[0,0,0,4]},{\"table\":{\"headerRows\":1,\"dontBreakRows\":true,\"widths\":[\"22%\",\"18%\",\"20%\",\"22%\",\"18%\"],\"body\":[[{\"text\":\"BANK NAME\",\"style\":\"tableHeaderLeft\"},{\"text\":\"BRANCH\",\"style\":\"tableHeaderLeft\"},{\"text\":\"ACCOUNT HOLDER\",\"style\":\"tableHeaderLeft\"},{\"text\":\"ACCOUNT NUMBER\",\"style\":\"tableHeaderLeft\"},{\"text\":\"IFSC CODE\",\"style\":\"tableHeaderLeft\"}],\"{{#buildRows}}{{bank0Name}}^^ {{bank0Branch}} ^^ {{bank0Holder}} ^^ {{bank0AccNo}} ^^ {{bank0Ifsc}} || {{bank1Name}}^^ {{bank1Branch}} ^^ {{bank1Holder}} ^^ {{bank1AccNo}} ^^ {{bank1Ifsc}}{{/buildRows}}\"]},\"layout\":\"lightHorizontalLines\"}],\"margin\":[8,5,8,5]}],[{\"stack\":[{\"text\":\"Education Details\",\"style\":\"subCardHeading\",\"margin\":[0,0,0,4]},{\"table\":{\"headerRows\":1,\"dontBreakRows\":true,\"widths\":[\"40%\",\"40%\",\"20%\"],\"body\":[[{\"text\":\"QUALIFICATION\",\"style\":\"tableHeaderLeft\"},{\"text\":\"INSTITUTION NAME\",\"style\":\"tableHeaderLeft\"},{\"text\":\"PASSING YEAR\",\"style\":\"tableHeaderLeft\"}],\"{{#buildRows}}{{edu0Qual}}^^ {{edu0Inst}} ^^ {{edu0Year}} || {{edu1Qual}}^^ {{edu1Inst}} ^^ {{edu1Year}}{{/buildRows}}\"]},\"layout\":\"lightHorizontalLines\"}],\"margin\":[8,5,8,5]}],[{\"stack\":[{\"text\":\"Place of Birth Details\",\"style\":\"subCardHeading\",\"margin\":[0,0,0,4]},{\"table\":{\"headerRows\":1,\"dontBreakRows\":true,\"widths\":[\"18%\",\"22%\",\"20%\",\"20%\",\"20%\"],\"body\":[[{\"text\":\"AREA TYPE\",\"style\":\"tableHeaderLeft\"},{\"text\":\"CITY\",\"style\":\"tableHeaderLeft\"},{\"text\":\"DISTRICT\",\"style\":\"tableHeaderLeft\"},{\"text\":\"LOCALITY\",\"style\":\"tableHeaderLeft\"},{\"text\":\"VILLAGE\",\"style\":\"tableHeaderLeft\"}],\"{{#buildRows}}{{pob0AreaType}}^^ {{pob0City}} ^^ {{pob0District}} ^^ {{pob0Locality}} ^^ {{pob0Village}}{{/buildRows}}\"]},\"layout\":\"lightHorizontalLines\"}],\"margin\":[8,5,8,5]}]]},\"layout\":{},\"margin\":[0,0,0,10]}]{{/membersList}}"
+          ]
+        },
+        "layout": "noBorders"
+      },
+      {
+        "columns": [
+          {
+            "text": "",
+            "width": "*"
+          },
+          {
+            "stack": [
+              {
+                "text": "______________________________",
+                "alignment": "center",
+                "color": "#64748B",
+                "margin": [
+                  0,
+                  18,
+                  0,
+                  4
+                ]
+              },
+              {
+                "text": "Sign of HOF ({{#fmtVal}}{{{headName}}}{{/fmtVal}})",
+                "bold": true,
+                "fontSize": 8.5,
+                "color": "#1B2430",
+                "alignment": "center"
+              }
+            ],
+            "width": "auto"
+          }
+        ],
+        "margin": [
+          0,
+          8,
+          0,
+          10
+        ]
+      },
+      {
+        "stack": [
+          {
+            "text": [
+              {
+                "text": "DISCLAIMER: ",
+                "bold": true
+              },
+              "This is a DRAFT PREVIEW generated prior to Family ID creation. The information displayed on this page is NOT proof of verified information and should NOT be used for any legal purpose."
+            ],
+            "fontSize": 6.5,
+            "color": "#475569",
+            "margin": [
+              0,
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "text": [
+              {
+                "text": "अस्वीकरण: ",
+                "bold": true
+              },
+              "यह परिवार आईडी निर्माण से पहले का प्रारूप पूर्वावलोकन (DRAFT PREVIEW) है। इस पृष्ठ पर प्रदर्शित जानकारी सत्यापित जानकारी का प्रमाण नहीं है और इसका उपयोग किसी कानूनी उद्देश्य के लिए नहीं किया जाना चाहिए।"
+            ],
+            "fontSize": 6.5,
+            "color": "#475569"
+          }
+        ]
+      }
+    ],
+    "styles": {
+      "cardHeading": {
+        "bold": true,
+        "fontSize": 9.5,
+        "color": "#1B2430"
+      },
+      "subCardHeading": {
+        "bold": true,
+        "fontSize": 8,
+        "color": "#1B2430"
+      },
+      "fieldLabel": {
+        "bold": true,
+        "fontSize": 5.8,
+        "color": "#64748B"
+      },
+      "fieldValue": {
+        "fontSize": 7,
+        "color": "#1B2430",
+        "margin": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "tableHeaderLeft": {
+        "bold": true,
+        "fontSize": 6.2,
+        "color": "#334155",
+        "alignment": "left",
+        "fillColor": "#F1F5F9"
+      },
+      "tableBodyLeft": {
+        "fontSize": 6.5,
+        "color": "#1B2430",
+        "alignment": "left"
+      },
+      "emptyRow": {
+        "fontSize": 6.5,
+        "color": "#64748B",
+        "italics": true,
+        "alignment": "left"
+      }
+    }
+  }
+}

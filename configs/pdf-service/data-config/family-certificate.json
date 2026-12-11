@@ -205,7 +205,7 @@
             "qrcodeConfig": [
               {
                 "variable": "qrcodeimage",
-                "value": "/upyog-ui/citizen/family/services?tenantId={{tenantId}}&familyId={{familyId}}"
+                "value": "upyog-ui/citizen/family/services?tenantId={{tenantId}}&familyId={{familyId}}"
               }
             ]
           },
